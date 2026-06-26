@@ -1,0 +1,6 @@
+C:\qemu-cluster-demo\qemu\qemu-system-x86_64w.exe -name nodo1 -hda C:\qemu-cluster-demo\disks\nodo1.qcow2 -net nic -net user,hostfwd=tcp:127.0.0.1:2221-:22 -m 1024 -smp 1 -accel whpx
+
+C:\qemu-cluster-demo\qemu\qemu-system-x86_64w.exe -name nodo2 -hda C:\qemu-cluster-demo\disks\nodo2.qcow2 -net nic -net user,hostfwd=tcp:127.0.0.1:2222-:22 -m 1024 -smp 1 -accel whpx
+
+cd C:\qemu-cluster-demo
+streamlit run app.py
